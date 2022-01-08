@@ -1,14 +1,13 @@
 # Getting Started with Kohi
-TODO
 
 ## Introduction
-TODO
+This page provides guidance on getting a workstation setup to work with Kohi.
 
 ## Required Workstation Setup
 You will need to have Clang and the Vulkan SDK installed:
  - Clang: https://releases.llvm.org/download.html
  - Vulkan SDK: https://vulkan.lunarg.com/
- - Git (Windows: https://git-scm.com/download/win, Mac/Linux can install this using your preferred package manager)
+ - Git (Windows: https://git-scm.com/download/win), (Mac/Linux: install this using your preferred package manager)
 
 I also use VS Code in the series: https://code.visualstudio.com/download
 
