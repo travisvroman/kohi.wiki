@@ -24,3 +24,5 @@ Kohi will be a 3D engine from the start, with most of it built from scratch with
 ## Platform Support
 Windows and Linux are both officially supported, with unofficial macOS support added by the community. Android and iOS runtime support may also be added down the road.
 
+## Roadmap
+See the [Roadmap](roadmap) for the planned roadmap and direction for the future of the engine.
