@@ -69,6 +69,7 @@ Renderer:
 - PBR
 - multithreading support (Vulkan/D3D12)
 - batch rendering (2d and 3d)
+- shadow maps
 
 
 
