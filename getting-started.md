@@ -11,6 +11,19 @@ You will need to have Clang and the Vulkan SDK installed:
 
 I also use VS Code in the series: https://code.visualstudio.com/download
 
+### Note for Linux:
+In order to get environment variables to exist, you'll need to run `source /path/to/vulkan/1.x.xxx.x/setup-env/sh`. For example, if following the video series and the Vulkan SDK is placed in the user directory, you'd run `source /vulkan/1.2.162.1/setup-env.sh`, changing out the version number, of course, for the one you have installed.
+
+However, running this only makes those changes to the currently open terminal. To make these variables persist across sessions, you will need to consult the documentation for the distribution you are using. As an example, for Ubuntu you would need to add the following lines to your `~/.profile` file:
+
+```bash
+if [ -d "$HOME/vulkan/1.2.162.1" ] ; then
+    source $HOME/vulkan/1.2.162.1/setup-env.sh
+fi
+```
+
+Again, change the version for the version you have installed.
+
 ## Cloning the Repository
 To download the code, run the following in command prompt or terminal:
 
