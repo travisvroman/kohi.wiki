@@ -12,6 +12,7 @@ The name "Kohi" (コーヒー) is a simplification of the Japanese word for "cof
 - [Support me on Patreon](https://patreon.com/travisvroman)
 - [Website](https://kohiengine.com)
 - [Forums](https://forums.kohiengine.com)
+- [API Documentation](https://kohiengine.com/docs/)
 
 ### Overview
 This page helps you learn how to use Kohi and its associated products. This wiki can be read as a manual, from start to finish, or can be used as a reference.
