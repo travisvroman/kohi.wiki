@@ -1,31 +1,22 @@
+# Kohi Engine Roadmap 
+The items in this list are not in any particular order. This list will be updated occasionally as development progresses.
 
-
-Engine general:
-- platform layer
-- cross-platform (desktop, Windows/Linux/Mac*) - mac is unofficial
+## Engine general:
 - official mac support
-- testing framework
 - mobile runtime support (android, IOS)
-- math library (vector math, etc) (SIMD)
-- hashtable
+- (SIMD)
 - dynamic arrays (marked as TODO because I want to revisit)
-- freelists, plus use of them in buffers
 - stack, queue, ring, pool, bst
 - logger (MT, channels)
-- clock
-- event system
-- input (desktop)
+- particles
 - input (mobile)
 - input (gamepad support)
 - string library (kstring structure)
-- linear allocator
-- dynamic allocator (variable-size allocations)
 - pool allocator
 - systems manager (plus 'system' interface which all systems should match)
 - threads
 - job system
 - resource system
-  - loaders: binary, text, image, material
   - todo loaders: bitmap font, system font, scene
 - binary file format for textures (with converter)
 - resource hot reload
@@ -51,29 +42,19 @@ Engine general:
 - terrain
 - skybox/skysphere
 
-Renderer:
-- renderer front/backend architecture scaffolding
-- Vulkan backend support
+## Renderer:
 - DirectX/OpenGL/Metal? backend support
-- textures
-- geometry
-- materials
 - renderable texture support
 - geometry generation (2d and 3d, e.g. cube, cylinder, etc.)
 - multiple renderpass support
 - configurable renderpasses (and framebuffers/use renderable textures)
-- Phong lighting model
-- Spec maps
-- normal maps
 - advanced materials
 - PBR
 - multithreading support (Vulkan/D3D12)
 - batch rendering (2d and 3d)
 - shadow maps
 
-
-
-UI: (separated section because number of controls)
+## UI: (separated section because number of controls)
 - UI system
 - Layering
 - UI file format
@@ -99,9 +80,31 @@ UI: (separated section because number of controls)
   * scroll container
   * textbox/textarea
 
-
-
-Other items:
+## Other items:
 - Documentation
 - Auto-Generated code documentation.
   - Requires that entire codebase be gone over and commented.
+
+
+## Done/Implemented Features
+- clock
+- event system
+- platform layer
+- cross-platform (desktop, Windows/Linux/Mac*) - mac is unofficial
+- testing framework
+- math library (vector math, etc)
+- hashtable
+- freelists, plus use of them in buffers
+- input (desktop)
+- linear allocator
+- dynamic allocator (variable-size allocations)
+- resource system
+  - loaders: binary, text, image, material
+- renderer front/backend architecture scaffolding
+- Vulkan backend support
+- textures
+- geometry
+- materials
+- Phong lighting model
+- Spec maps
+- normal maps
