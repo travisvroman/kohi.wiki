@@ -2,22 +2,20 @@
 The items in this list are not in any particular order. This list will be updated occasionally as development progresses.
 
 ## Engine general:
-- official mac support
+- in-game object unloading (meshes, etc.)
 - mobile runtime support (android, IOS)
 - (SIMD)
 - dynamic arrays (marked as TODO because I want to revisit)
 - stack, queue, ring, pool, bst
-- logger (MT, channels)
+- logger (Multi-threading, channels)
 - particles
 - input (mobile)
 - input (gamepad support)
 - string library (kstring structure)
 - pool allocator
 - systems manager (plus 'system' interface which all systems should match)
-- threads
-- job system
 - resource system
-  - todo loaders: bitmap font, system font, scene
+  - todo loaders: scene
 - binary file format for textures (with converter)
 - resource hot reload
 - ECS
@@ -25,29 +23,29 @@ The items in this list are not in any particular order. This list will be update
   - File format/load/save
 - prefabs
 - Raycasting
-- Object Picking
+- Object Picking (1/2 done)
 - Gizmos (might fall under UI?)
-- world editor
 - AUDIO
 - PHYSICS
 - networking?
 - profiling
 - proper editor and 'runtime' binaries (replace testbed)
-- game/editor logic library (dll/.so) hot reload
+  - world editor
+  - UI editor
+  - game/editor logic library (dll/.so) hot reload
 - keymaps/keybindings
 - kvars (configurable 'global' settings)
-- engine configuration
+- console/console consumer
+- console commands
+- application configuration
 - timeline system
 - skeletal animation system
 - terrain
-- skybox/skysphere
+- skysphere
 
 ## Renderer:
 - DirectX/OpenGL/Metal? backend support
-- renderable texture support
 - geometry generation (2d and 3d, e.g. cube, cylinder, etc.)
-- multiple renderpass support
-- configurable renderpasses (and framebuffers/use renderable textures)
 - advanced materials
 - PBR
 - multithreading support (Vulkan/D3D12)
@@ -63,7 +61,7 @@ The items in this list are not in any particular order. This list will be update
 - control focus (tab order?)
 - docking
 - drag and drop support
- - UI Controls (one of the few engine-level areas that uses OOP):
+- UI Controls (one of the few engine-level areas that uses OOP):
   * Base control - all controls come from this
   * panel
   * image box
@@ -79,11 +77,10 @@ The items in this list are not in any particular order. This list will be update
   * scrollbar
   * scroll container
   * textbox/textarea
+  * in-game debug console
 
 ## Other items:
 - Documentation
-- Auto-Generated code documentation.
-  - Requires that entire codebase be gone over and commented.
 
 
 ## Done/Implemented Features
@@ -99,7 +96,7 @@ The items in this list are not in any particular order. This list will be update
 - linear allocator
 - dynamic allocator (variable-size allocations)
 - resource system
-  - loaders: binary, text, image, material
+  - loaders: binary, text, image, material, bitmap font, system font
 - renderer front/backend architecture scaffolding
 - Vulkan backend support
 - textures
@@ -108,3 +105,14 @@ The items in this list are not in any particular order. This list will be update
 - Phong lighting model
 - Spec maps
 - normal maps
+- official mac support
+- job system
+- threads
+- skybox
+- renderable texture support
+- multiple renderpass support
+- configurable renderpasses (and framebuffers/use renderable textures)
+- UI Controls (in progress):
+  * text control (system and bitmap font)
+- Auto-Generated code documentation.
+  - Requires that entire codebase be gone over and commented.
