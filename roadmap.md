@@ -66,7 +66,6 @@ The items in this list are not in any particular order. This list will be update
   * panel
   * image box
   * viewport control (world/scenes will be switched to use these as render targets)
-  * text control (system and bitmap font)
   * rich text control (system text w/ multicolour, bold/italic, etc. and bitmap text with multicolour only)
   * button
   * checkbox
