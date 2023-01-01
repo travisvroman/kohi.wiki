@@ -87,7 +87,7 @@ The items in this list are not in any particular order. This list will be update
 - clock
 - event system
 - platform layer
-- cross-platform (desktop, Windows/Linux/Mac*) - mac is unofficial
+- cross-platform (desktop, Windows/Linux/macOS)
 - testing framework
 - math library (vector math, etc)
 - hashtable
