@@ -2,7 +2,7 @@
 The items in this list are not in any particular order. This list will be updated occasionally as development progresses.
 
 ## Engine general:
-- in-game object unloading (meshes, etc.)
+
 - mobile runtime support (android, IOS)
 - (SIMD)
 - dynamic arrays (marked as TODO because I want to revisit)
@@ -13,14 +13,9 @@ The items in this list are not in any particular order. This list will be update
 - input (gamepad support)
 - string library (kstring structure)
 - pool allocator
-- systems manager (plus 'system' interface which all systems should match)
-- resource system
-  - todo loaders: scene
 - binary file format for textures (with converter)
 - resource hot reload
 - ECS
-- Scene/Level
-  - File format/load/save
 - prefabs
 - Raycasting
 - Object Picking (1/2 done)
@@ -29,15 +24,10 @@ The items in this list are not in any particular order. This list will be update
 - PHYSICS
 - networking?
 - profiling
-- proper editor and 'runtime' binaries (replace testbed)
+- proper editor and 'runtime' binaries (alongside testbed)
   - world editor
   - UI editor
   - game/editor logic library (dll/.so) hot reload
-- keymaps/keybindings
-- kvars (configurable 'global' settings)
-- console/console consumer
-- console commands
-- application configuration
 - timeline system
 - skeletal animation system
 - terrain
@@ -96,7 +86,7 @@ The items in this list are not in any particular order. This list will be update
 - linear allocator
 - dynamic allocator (variable-size allocations)
 - resource system
-  - loaders: binary, text, image, material, bitmap font, system font
+  - loaders: binary, text, image, material, bitmap font, system font, scene
 - renderer front/backend architecture scaffolding
 - Vulkan backend support
 - textures
@@ -116,3 +106,12 @@ The items in this list are not in any particular order. This list will be update
   * text control (system and bitmap font)
 - Auto-Generated code documentation.
   - Requires that entire codebase be gone over and commented.
+- in-game object unloading (meshes, etc.)
+- systems manager (plus 'system' interface which all systems should match)
+- Scene/Level
+  - File format/load/save
+- keymaps/keybindings
+- kvars (configurable 'global' settings)
+- console/console consumer
+- console commands
+- application configuration
