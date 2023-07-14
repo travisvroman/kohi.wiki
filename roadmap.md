@@ -2,11 +2,10 @@
 The items in this list are not in any particular order. This list will be updated occasionally as development progresses.
 
 ## Engine general:
-
 - mobile runtime support (android, IOS)
 - (SIMD)
 - dynamic arrays (marked as TODO because I want to revisit)
-- stack, queue, ring, pool, bst
+- queue, pool, bst
 - logger (Multi-threading, channels)
 - particles
 - input (mobile)
@@ -27,16 +26,16 @@ The items in this list are not in any particular order. This list will be update
 - proper editor and 'runtime' binaries (alongside testbed)
   - world editor
   - UI editor
-  - game/editor logic library (dll/.so) hot reload
+  - editor logic library (dll/.so) hot reload
 - timeline system
 - skeletal animation system
-- skysphere
+- skysphere (i.e dynamic day/night cycles)
 - volumes (precomputed visibility volume and other types of volumes like triggers for gameplay, physics volumes, weather/weather occlusion)
 
 ## Renderer:
 - DirectX/OpenGL/Metal? backend support
 - geometry generation (2d and 3d, e.g. cube, cylinder, etc.)
-- advanced materials
+- advanced materials (WIP)
 - PBR
 - multithreading support (Vulkan/D3D12)
 - batch rendering (2d and 3d)
@@ -115,3 +114,9 @@ The items in this list are not in any particular order. This list will be update
 - console commands
 - application configuration
 - terrain
+- containers
+  - stack
+  - hashtable
+  - freelist
+  - dynamic arrays  
+  - ring
