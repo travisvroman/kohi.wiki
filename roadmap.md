@@ -30,6 +30,7 @@ The items in this list are not in any particular order. This list will be update
 - timeline system
 - skeletal animation system
 - skysphere (i.e dynamic day/night cycles)
+- water plane
 - volumes (precomputed visibility volume and other types of volumes like triggers for gameplay, physics volumes, weather/weather occlusion)
 
 ## Renderer:
