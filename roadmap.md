@@ -30,7 +30,6 @@ The items in this list are not in any particular order. This list will be update
   - game/editor logic library (dll/.so) hot reload
 - timeline system
 - skeletal animation system
-- terrain
 - skysphere
 - volumes (precomputed visibility volume and other types of volumes like triggers for gameplay, physics volumes, weather/weather occlusion)
 
@@ -115,3 +114,4 @@ The items in this list are not in any particular order. This list will be update
 - console/console consumer
 - console commands
 - application configuration
+- terrain
