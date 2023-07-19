@@ -6,6 +6,7 @@ The items in this list are not in any particular order. This list will be update
 - (SIMD)
 - dynamic arrays (marked as TODO because I want to revisit)
 - queue, pool, bst
+- quadtrees/octrees
 - logger (Multi-threading, channels)
 - particles
 - input (mobile)
@@ -31,6 +32,11 @@ The items in this list are not in any particular order. This list will be update
 - skeletal animation system
 - skysphere (i.e dynamic day/night cycles)
 - water plane
+- terrain
+  - chunking/culling
+  - LOD/tessellation
+  - holes
+  - collision
 - volumes (precomputed visibility volume and other types of volumes like triggers for gameplay, physics volumes, weather/weather occlusion)
 
 ## Renderer:
@@ -41,6 +47,7 @@ The items in this list are not in any particular order. This list will be update
 - multithreading support (Vulkan/D3D12)
 - batch rendering (2d and 3d)
 - shadow maps
+- texture mipmapping
 
 ## UI: (separated section because number of controls)
 - UI system
@@ -115,6 +122,7 @@ The items in this list are not in any particular order. This list will be update
 - console commands
 - application configuration
 - terrain
+  - pixel picking
 - containers
   - stack
   - hashtable
