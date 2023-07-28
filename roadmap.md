@@ -17,7 +17,6 @@ The items in this list are not in any particular order. This list will be update
 - resource hot reload
 - ECS
 - prefabs
-- Raycasting
 - Object Picking (1/2 done)
 - Gizmos (might fall under UI?)
 - AUDIO
@@ -129,3 +128,4 @@ The items in this list are not in any particular order. This list will be update
   - freelist
   - dynamic arrays  
   - ring
+- Raycasting
