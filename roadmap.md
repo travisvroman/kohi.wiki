@@ -8,6 +8,7 @@ The items in this list are not in any particular order. This list will be update
 - queue, pool, bst
 - quadtrees/octrees
 - logger (Multi-threading, channels)
+- billboards
 - particles
 - input (mobile)
 - input (gamepad support)
